@@ -1,0 +1,3 @@
+Attendance_ID,Employee_ID,Date,Check_In_Time,Check_In_Location,Check_Out_Time,Check_Out_Location,Status,Work_Type,Site_or_Client_Visited,Remarks
+EMP003_20250922,EMP003,2025-09-22,2025-09-22 09:32:00,"18.5204,73.8567",2025-09-22 18:05:00,"18.5204,73.8567",Present,Field Visit,Deepak Joshi site visit,
+EMP004_20250922,EMP004,2025-09-22,2025-09-22 10:05:00,"19.1197,72.8468",2025-09-22 17:40:00,"19.1197,72.8468",Present,Office,,

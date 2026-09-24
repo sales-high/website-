@@ -1,0 +1,2 @@
+Customer_ID,Lead_ID,Customer_Name,Phone,Email,Installation_Address,City,State,Pincode,System_Size_kW,Contract_Value,Onboarding_Date,Account_Manager
+CUST-0001,LEAD-250601-0090,Ramesh Agro Industries,9822055555,ramesh.agro@gmail.com,Chakan MIDC,Pune,Maharashtra,410501,100,4200000,2025-07-15,EMP002

@@ -1,0 +1,2 @@
+Leave_ID,Employee_ID,Leave_Type,From_Date,To_Date,Reason,Status,Approved_By
+LV-0001,EMP004,Casual,2025-10-02,2025-10-03,Family function,Pending,

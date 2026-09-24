@@ -1,0 +1,5 @@
+Lead_ID,Date_Created,Customer_Name,Phone,Email,Address,City,Lead_Source,Property_Type,Estimated_System_Size_kW,Monthly_Electricity_Bill,Lead_Status,Assigned_To,Next_Follow_Up_Date,Lost_Reason,Notes
+LEAD-250901-0001,2025-09-01,Deepak Joshi,9822011111,deepak.joshi@gmail.com,12 FC Road,Pune,Referral,Residential,5,4500,Site Visit Scheduled,EMP003,2025-09-26,,"Interested in rooftop, wants subsidy details"
+LEAD-250903-0002,2025-09-03,Meera Textiles Pvt Ltd,9822022222,accounts@meeratextiles.com,MIDC Bhosari,Pune,Exhibition,Commercial,50,180000,Quotation Sent,EMP003,2025-09-27,,"Factory rooftop, needs net metering"
+LEAD-250905-0003,2025-09-05,Sanjay Kulkarni,9822033333,sanjayk@gmail.com,Kothrud,Pune,Website,Residential,3,2800,New,EMP003,2025-09-25,,Filled contact form on website
+LEAD-250820-0004,2025-08-20,Farhan Sheikh,9822044444,farhan@gmail.com,Andheri West,Mumbai,Cold Call,Residential,4,3600,Lost,EMP004,,Price,Chose a cheaper local vendor

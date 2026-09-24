@@ -1,0 +1,2 @@
+Project_ID,Customer_ID,Project_Stage,Site_Survey_Date,Installation_Start_Date,Installation_End_Date,Commissioning_Date,System_Size_kW,Panel_Brand,Inverter_Brand,Assigned_Engineer,Percent_Complete,Site_Photos,Notes
+PRJ-0001,CUST-0001,Installation,2025-07-20,2025-09-10,,,100,Waaree,Growatt,EMP005,60,,"Structure done, panel mounting in progress"

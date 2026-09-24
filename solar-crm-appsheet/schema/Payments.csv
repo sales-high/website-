@@ -1,0 +1,2 @@
+Payment_ID,Customer_ID,Project_ID,Payment_Date,Amount,Payment_Stage,Mode,Reference_No,Received_By
+PAY-0001,CUST-0001,PRJ-0001,2025-07-16,1260000,Booking Advance,Bank Transfer,NEFT23890123,EMP002

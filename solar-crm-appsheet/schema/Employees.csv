@@ -1,0 +1,6 @@
+Employee_ID,Full_Name,Role,Email,Phone,Reporting_Manager_ID,Territory,Date_of_Joining,Status,Base_Location,Photo
+EMP001,Rohit Sharma,Admin,rohit.sharma@saleshigh.in,9876500001,,Head Office,2022-01-10,Active,"Pune, MH",
+EMP002,Anita Verma,Sales Manager,anita.verma@saleshigh.in,9876500002,EMP001,West Zone,2022-03-15,Active,"Pune, MH",
+EMP003,Vikram Singh,Sales Executive,vikram.singh@saleshigh.in,9876500003,EMP002,Pune City,2023-02-01,Active,"Pune, MH",
+EMP004,Priya Nair,Sales Executive,priya.nair@saleshigh.in,9876500004,EMP002,Mumbai,2023-06-20,Active,"Mumbai, MH",
+EMP005,Suresh Patil,Site Engineer,suresh.patil@saleshigh.in,9876500005,EMP001,West Zone,2022-11-05,Active,"Pune, MH",

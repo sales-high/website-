@@ -1,0 +1,3 @@
+Quotation_ID,Lead_ID,Date,System_Size_kW,Panel_Type,Inverter_Type,Total_Amount,Subsidy_Amount,Validity_Date,Status,Prepared_By
+QUO-0001,LEAD-250903-0002,2025-09-06,50,Mono PERC,String,2250000,0,2025-10-06,Sent,EMP003
+QUO-0002,LEAD-250901-0001,2025-09-04,5,Mono PERC,String,275000,78000,2025-10-04,Draft,EMP003

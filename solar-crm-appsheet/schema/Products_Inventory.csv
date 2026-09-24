@@ -1,0 +1,4 @@
+Product_ID,Product_Name,Category,Brand,Unit,Stock_Quantity,Unit_Cost,Unit_Price,Reorder_Level,Warehouse_Location
+PRD-0001,540W Mono PERC Panel,Solar Panel,Waaree,Piece,240,9500,12000,40,Pune Warehouse
+PRD-0002,5kW String Inverter,Inverter,Growatt,Piece,18,38000,46000,5,Pune Warehouse
+PRD-0003,Aluminium Mounting Rail (3m),Mounting Structure,Generic,Piece,150,850,1100,30,Pune Warehouse
