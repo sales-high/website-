@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "custom": false,
+      "palette": [
+        {"slug": "navy", "name": "Navy", "color": "#0B2545"},
+        {"slug": "amber", "name": "Amber (sun)", "color": "#F5A300"},
+        {"slug": "teal", "name": "Teal", "color": "#0E7C66"},
+        {"slug": "sky", "name": "Sky", "color": "#DCEBFA"},
+        {"slug": "surface-alt", "name": "Surface alt", "color": "#F4F7FB"},
+        {"slug": "white", "name": "White", "color": "#FFFFFF"}
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {"slug": "display", "name": "Sora", "fontFamily": "\"Sora\", \"Segoe UI\", system-ui, sans-serif"},
+        {"slug": "sans", "name": "Inter", "fontFamily": "\"Inter\", \"Segoe UI\", system-ui, sans-serif"}
+      ]
+    },
+    "layout": {"contentSize": "760px", "wideSize": "1200px"}
+  },
+  "styles": {
+    "typography": {"fontFamily": "var(--wp--preset--font-family--sans)"}
+  }
+}

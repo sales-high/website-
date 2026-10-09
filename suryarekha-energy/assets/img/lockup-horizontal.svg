@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" width="800" height="192" role="img" aria-label="Suryarekha Energy">
+  <!-- Wordmark uses live text in Sora. Install Sora (SIL OFL) before opening, or convert text to outlines in Illustrator/Figma/Inkscape before sending to print. -->
+  <g transform="scale(1.5)">
+    <path d="M15.06 25 A24 24 0 0 1 48.94 25 Z" fill="#F5A300"/>
+    <path d="M12.51 28 L51.49 28 A24 24 0 0 1 54.63 34 L9.37 34 A24 24 0 0 1 12.51 28 Z" fill="#F5A300"/>
+    <path d="M8.53 37 L55.47 37 A24 24 0 0 1 55.98 41 L8.02 41 A24 24 0 0 1 8.53 37 Z" fill="#F5A300"/>
+    <polygon points="6,46 58,46 52,60 12,60" fill="#0B2545"/>
+    <line x1="32" y1="46" x2="32" y2="60" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="9" y1="53" x2="55" y2="53" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+  <text x="112" y="56" font-family="Sora, 'Segoe UI', sans-serif" font-weight="700" font-size="46" letter-spacing="-0.9" fill="#0B2545">Suryarekha</text>
+  <text x="114" y="82" font-family="Sora, 'Segoe UI', sans-serif" font-weight="400" font-size="16" letter-spacing="4.5" fill="#0B2545">ENERGY</text>
+</svg>
